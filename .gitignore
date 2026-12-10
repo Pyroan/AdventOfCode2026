@@ -1,0 +1,7 @@
+*/key.txt
+# the site asks us not to post puzzle inputs.
+*/day*.txt
+
+.vscode/
+
+__pycache__/
